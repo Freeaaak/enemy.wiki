@@ -1,0 +1,1 @@
+In enemy we have used a c equivalent of pythons paramiko ssh library, it is a .so file that needs to be in the right gcc directory it will include itself automatically, if not just add a command line flag to include it individually.
